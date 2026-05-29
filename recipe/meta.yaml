@@ -1,5 +1,5 @@
 {% set name = "openinference-instrumentation-openai-agents" %}
-{% set version = "1.5.0" %}
+{% set version = "1.5.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/openinference_instrumentation_openai_agents-{{ version }}.tar.gz
-  sha256: 9d0b8efe85444c350a67c68ae02b7a18ba4adf2ba694c327b822db875efebaba
+  sha256: 3282832eeeb95be0606efaf99c9180f072736888b84680eab0163209a30c420b
 
 build:
   noarch: python
